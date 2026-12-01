@@ -41,3 +41,6 @@ frontend/coverage/
 frontend/cypress/videos/
 frontend/cypress/screenshots/
 
+
+# ── Secrets (5.1) ─────────────────────────────────────────────
+.env

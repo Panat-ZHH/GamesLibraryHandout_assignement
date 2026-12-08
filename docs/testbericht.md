@@ -1,6 +1,6 @@
 # Testbericht games-service
 
-08.12.2026 · Panat-ZHH (testverantwortlich), Team GamesLibrary (Panat-ZHH, JohanStefanes) · Commit `f62d70e`
+08.12.2026 · Panat-ZHH (testverantwortlich), Team GamesLibrary (Panat-ZHH, JohanStefanes) · Commit `f62d70e` · Pipeline Run #16 grün, Log `test (backend)`: «Tests run: 25, Failures: 0, Errors: 0, Skipped: 0» (gleich wie lokal)
 
 ## Umfang
 
@@ -14,11 +14,7 @@ Getestet: alle Tests im Ordner `backend`, neu die Controller-Schicht mit `GameCo
 | T2 | `GameControllerTest`: Suche «portal» | 200, 1 Treffer «Portal» | bestanden |
 | T3 | `GameControllerTest`: ID 99 unbekannt | 404, Feld `message` | bestanden |
 | T4–T7 | `GameApiIntegrationTest` (Liste, Suche ±, ID unbekannt) | Status und JSON | 4/4 bestanden |
-| T8–T16 | `GameServiceTest` (CRUD, Suche, unbekannte ID) | Rückgabe bzw. Exception | 9/9 bestanden |
-| T17–T22 | `TitleNormalizerTest` | normalisierter Titel bzw. Exception | 6/6 bestanden |
-| T23–T25 | `GameBadgesTest` (2), `BackendApplicationTests` (1) | neu/nicht neu, Kontext startet | 3/3 bestanden |
-
-Pipeline: Run #16 auf `f62d70e` grün, Log `test (backend)`: «Tests run: 25, Failures: 0, Errors: 0, Skipped: 0» (gleich wie lokal).
+| T8–T25 | `GameServiceTest` (9), `TitleNormalizerTest` (6), `GameBadgesTest` (2), `BackendApplicationTests` (1) | Rückgabe, Exception bzw. Kontext startet | 18/18 bestanden |
 
 ## Offene Defekte
 
@@ -36,9 +32,7 @@ Pipeline: Run #16 auf `f62d70e` grün, Log `test (backend)`: «Tests run: 25, Fa
 | Testabdeckung | JaCoCo «Total», Instructions 263 / 509 (`GameController` 11 / 51 = 22 %) | 52 % |
 | Durchlaufquote | 25 durchgeführt (25 run − 0 skipped) / 25 geplant | 100 % |
 | Erfolgsquote | 25 bestanden / 25 durchgeführt | 100 % |
-| Fehlerdichte | 1 Defekt im Code (D1) / 107 ausführbare Zeilen × 1000; `GlobalExceptionHandler` 1 / 22 × 1000 | 9,3 bzw. 45 |
-
-D2 bis D4 sind Lücken in den Tests, nicht im Code, und zählen nicht zur Fehlerdichte.
+| Fehlerdichte | 1 Defekt im Code (D1) / 107 ausführbare Zeilen × 1000; `GlobalExceptionHandler` 1 / 22 × 1000 (D2–D4 sind Testlücken, kein Code-Defekt) | 9,3 bzw. 45 |
 
 ## Empfehlung
 
